@@ -1,0 +1,40 @@
+{
+  "strategy": {
+    "total_return_pct": 61.94,
+    "cagr_pct": 27.64,
+    "annual_volatility_pct": 36.83,
+    "sharpe": 0.84,
+    "max_drawdown_pct": -26.8,
+    "calmar": 1.03,
+    "final_equity": 16193.64,
+    "days": 721,
+    "trades": 4,
+    "win_rate_pct": 75.0,
+    "profit_factor": 6.58,
+    "avg_trade_pct": 14.27,
+    "avg_bars_held": 71.5,
+    "exposure_pct": 39.7
+  },
+  "benchmark": {
+    "total_return_pct": -56.89,
+    "cagr_pct": -34.68,
+    "annual_volatility_pct": 69.2,
+    "sharpe": -0.27,
+    "max_drawdown_pct": -72.5,
+    "calmar": -0.48,
+    "final_equity": 4311.14,
+    "days": 721,
+    "trades": 0,
+    "win_rate_pct": null,
+    "profit_factor": null,
+    "avg_trade_pct": null,
+    "avg_bars_held": null,
+    "exposure_pct": 0.0
+  },
+  "params": {
+    "entry_n": 40,
+    "exit_n": 20,
+    "cost_bps": 10.0,
+    "initial_capital": 10000.0
+  }
+}
